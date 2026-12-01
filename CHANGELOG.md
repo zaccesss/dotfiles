@@ -8,6 +8,10 @@ A patch step for fixes, a minor step for additions and a major step when the lay
 
 ## [Unreleased]
 
+### Changed
+
+- `pre-commit` no longer prints a warning when committing straight to `main` or `master`. Small changes go straight to main on purpose, so the warning was only noise. The secret, large file and `.env` checks are unchanged.
+
 ## [2.14.0] - 2026-11-20
 
 ### Fixed

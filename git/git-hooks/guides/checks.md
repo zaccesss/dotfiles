@@ -25,12 +25,6 @@ Every check across the three hooks, what triggers it and what happens.
 > covers well-known, high-confidence token shapes. A proper scan (gitleaks or equivalent) run
 > in CI is still the source of truth.
 
-### Warned, does not block
-
-- Committing while checked out directly on `main` or `master`, deliberately a warning rather
-  than a block since not every repo uses a branch-per-change workflow, a hard block here would
-  be disruptive on one where committing straight to main is the accepted pattern
-
 ## pre-push
 
 ### Blocked

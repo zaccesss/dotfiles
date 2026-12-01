@@ -1,12 +1,10 @@
 #!/bin/sh
-# Runs before a commit is created. Four checks, three blocking:
+# Runs before a commit is created. Three checks, all blocking:
 #   1. Known secret patterns in the staged diff
 #   2. A large file staged without Git LFS tracking it
 #   3. An .env-pattern file staged, even if .gitignore should have caught it
-#   4. Committing directly on main/master (warns, does not block, since some
-#      repos never use branches and a hard block here would be disruptive)
 #
-# Extension point: add your own project or personal checks below section 4,
+# Extension point: add your own project or personal checks below section 3,
 # for example a content-style rule, a naming convention or a licence-header
 # check. Keep the same pattern each existing check uses: print a clear
 # "Error: ..." line and set a flag, then exit 1 once every check has run so
@@ -116,12 +114,6 @@ for f in $staged_files; do
             ;;
     esac
 done
-
-# --- 4. Direct commit to main/master (warning only, not a block) --------
-branch=$(git rev-parse --abbrev-ref HEAD 2>/dev/null)
-if [ "$branch" = "main" ] || [ "$branch" = "master" ]; then
-    echo "Warning: committing directly to $branch. Consider a branch + PR instead."
-fi
 
 # --- Extension point -------------------------------------------------------
 # Add your own checks here, following the same pattern: set a flag on

@@ -41,8 +41,7 @@ Cream, Warm Dark and Warm Light.
 - **`pre-commit`** - blocks a commit containing a known secret pattern (cloud provider keys,
   source control tokens, payment and messaging API keys, private key headers,
   database connection strings with an embedded password), a file at or over 50MB not
-  tracked by Git LFS or an `.env`-pattern file. Warns, does not block, on committing directly
-  to `main`/`master`.
+  tracked by Git LFS or an `.env`-pattern file.
 - **`pre-push`** - blocks a force-push that would rewrite `main`/`master`'s history. Passes
   through to Git LFS's own pre-push hook afterward, for any repo that uses LFS.
 - **`post-checkout`, `post-commit`, `post-merge`** - plain Git LFS passthrough, unrelated to
