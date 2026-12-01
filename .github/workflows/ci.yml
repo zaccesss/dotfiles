@@ -607,16 +607,17 @@ jobs:
           tmux kill-session -t ci
 
       - name: Source every theme file in a session and read its copy mode colours back
+        # a separate socket, since the smoke test's server can still be exiting when this step starts
         run: |
-          tmux -f tmux.conf new-session -d -s themes
+          tmux -L themes -f tmux.conf new-session -d -s themes
           for f in themes/zacess-*.conf; do
-            tmux source-file "$f"
+            tmux -L themes source-file "$f"
             wanted="$(sed -n 's/^set -g mode-style "\(.*\)"$/\1/p' "$f")"
-            got="$(tmux show -gv mode-style)"
+            got="$(tmux -L themes show -gv mode-style)"
             [ "$got" = "$wanted" ] || { echo "$f: mode-style is $got, not $wanted"; exit 1; }
             echo "ok $f ($got)"
           done
-          tmux kill-session -t themes
+          tmux -L themes kill-server
 
       - name: Check each Windows theme is the shared one without the options psmux rejects
         run: |
