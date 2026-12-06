@@ -2,7 +2,7 @@
 """Copies the ten Zacess themes from a pinned Zacess Themes release into palette/zacess.json.
 
     scripts/sync-palette.py                    the release pinned in palette/zacess.json
-    scripts/sync-palette.py --version 1.0.0    move the pin to that release and copy it
+    scripts/sync-palette.py --version 1.1.0    move the pin to that release and copy it
     scripts/sync-palette.py --from <clone>     read the release from a local clone's tag, offline
     scripts/sync-palette.py --palette-only     the palette and the generated files, leaving the editor pins
     scripts/sync-palette.py --check            exit 1 when the palette or a pin differs from the release

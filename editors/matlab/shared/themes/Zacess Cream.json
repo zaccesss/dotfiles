@@ -13,14 +13,14 @@
       98
     ],
     "matlab.colors.StringColor": [
-      0,
-      68,
-      12
+      38,
+      64,
+      2
     ],
     "matlab.colors.SystemCommandColor": [
-      85,
-      0,
-      54
+      59,
+      8,
+      73
     ],
     "matlab.colors.ValidationSectionColor": [
       0,
@@ -28,23 +28,23 @@
       50
     ],
     "matlab.colors.UnterminatedStringColor": [
-      119,
-      0,
-      4
+      98,
+      3,
+      30
     ],
     "matlab.colors.SyntaxErrorColor": [
-      119,
-      0,
-      4
+      98,
+      3,
+      30
     ],
     "matlab.colors.commandwindow.ErrorColor": [
-      119,
-      0,
-      4
+      98,
+      3,
+      30
     ],
     "matlab.colors.commandwindow.WarningColor": [
-      69,
-      23,
+      61,
+      15,
       0
     ],
     "matlab.colors.commandwindow.HyperlinkColor": [
@@ -53,8 +53,8 @@
       152
     ],
     "matlab.colors.programmingtools.CodeAnalyzerWarningColor": [
-      69,
-      23,
+      61,
+      15,
       0
     ],
     "matlab.colors.programmingtools.CodeAnalyzerInfoColor": [

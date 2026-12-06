@@ -6,7 +6,7 @@ set titlecolor bold,#fff,#039
 set statuscolor #fff,#039
 set promptcolor #fff,#039
 set minicolor #fff,#039
-set errorcolor bold,#fff,#c00
+set errorcolor bold,#fff,#900
 set keycolor bold,#fff,#039
 set functioncolor #000
 set numbercolor #222

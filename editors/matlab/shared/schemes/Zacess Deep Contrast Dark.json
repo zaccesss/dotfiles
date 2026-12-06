@@ -8,10 +8,10 @@
   "RightHandTextLimitLineColor": "#8C8C8C",
   "MATLABSyntaxHighlightingColors": {
     "KeywordsColor": "#67AEFF",
-    "CommentsColor": "#00C600",
+    "CommentsColor": "#97E008",
     "StringsColor": "#FFAA7C",
     "UnterminatedStringsColor": "#FE8167",
-    "SystemCommandsColor": "#FFABFD",
+    "SystemCommandsColor": "#F9AFFA",
     "ValidationSectionsColor": "#00EBB1",
     "SyntaxErrorsColor": "#FE8167",
     "EnableSyntaxHighlighting": true,
@@ -19,12 +19,12 @@
   },
   "MATLABOutputColors": {
     "ErrorTextColor": "#FE8167",
-    "WarningTextColor": "#E19E00",
+    "WarningTextColor": "#BFAE31",
     "HyperlinksInCommandWindowColor": "#1DB4FF"
   },
   "ProgrammingTools": {
     "CodeAnalyzerColors": {
-      "WarningsColor": "#E19E00",
+      "WarningsColor": "#BFAE31",
       "InfoColor": "#1DB4FF",
       "AutofixHighlight": true,
       "AutofixHighlightColor": "#262626"
@@ -39,18 +39,18 @@
   "OtherLanguages": {
     "C": {
       "KeywordsColor": "#67AEFF",
-      "CommentsColor": "#00C600",
+      "CommentsColor": "#97E008",
       "StringsColor": "#FFAA7C",
-      "PreprocessorColor": "#FFABFD",
+      "PreprocessorColor": "#F9AFFA",
       "CharactersColor": "#FFAA7C",
       "EnableSyntaxHighlighting": true,
       "ApplySmartIndentWhileTyping": true
     },
     "Cpp": {
       "KeywordsColor": "#67AEFF",
-      "CommentsColor": "#00C600",
+      "CommentsColor": "#97E008",
       "StringsColor": "#FFAA7C",
-      "PreprocessorColor": "#FFABFD",
+      "PreprocessorColor": "#F9AFFA",
       "CharactersColor": "#FFAA7C",
       "EnableSyntaxHighlighting": true,
       "ApplySmartIndentWhileTyping": true
@@ -60,11 +60,11 @@
       "AttributeValueColor": "#FFAA7C",
       "CDATASectionColor": "#FFAA7C",
       "CharacterColor": "#FFAA7C",
-      "CommentColor": "#00C600",
-      "DOCTYPEDeclarationColor": "#FFABFD",
+      "CommentColor": "#97E008",
+      "DOCTYPEDeclarationColor": "#F9AFFA",
       "ErrorColor": "#FE8167",
       "TagColor": "#67AEFF",
-      "ProcessingInstructionColor": "#FFABFD",
+      "ProcessingInstructionColor": "#F9AFFA",
       "EnableSyntaxHighlighting": true,
       "ApplySmartIndentWhileTyping": true
     },
@@ -73,17 +73,17 @@
       "AttributeValueColor": "#FFAA7C",
       "CDATASectionColor": "#FFAA7C",
       "CharacterColor": "#FFAA7C",
-      "CommentColor": "#00C600",
-      "DOCTYPEDeclarationColor": "#FFABFD",
+      "CommentColor": "#97E008",
+      "DOCTYPEDeclarationColor": "#F9AFFA",
       "ErrorColor": "#FE8167",
       "TagColor": "#67AEFF",
-      "ProcessingInstructionColor": "#FFABFD",
+      "ProcessingInstructionColor": "#F9AFFA",
       "EnableSyntaxHighlighting": true,
       "ApplySmartIndentWhileTyping": true
     },
     "Simscape": {
       "KeywordsColor": "#67AEFF",
-      "CommentsColor": "#00C600",
+      "CommentsColor": "#97E008",
       "StringsColor": "#FFAA7C",
       "UnterminatedStringsColor": "#FE8167",
       "EnableSyntaxHighlighting": true,
@@ -91,7 +91,7 @@
     },
     "Java": {
       "KeywordsColor": "#67AEFF",
-      "CommentsColor": "#00C600",
+      "CommentsColor": "#97E008",
       "StringsColor": "#FFAA7C",
       "CharactersColor": "#FFAA7C",
       "EnableSyntaxHighlighting": true,
@@ -99,42 +99,42 @@
     },
     "Javascript": {
       "KeywordsColor": "#67AEFF",
-      "CommentsColor": "#00C600",
+      "CommentsColor": "#97E008",
       "StringsColor": "#FFAA7C",
       "EnableSyntaxHighlighting": true,
       "ApplySmartIndentWhileTyping": true
     },
     "Markdown": {
-      "HeadingsColor": "#FFDF5A",
-      "HorizontalRuleColor": "#E19E00",
+      "HeadingsColor": "#FFED79",
+      "HorizontalRuleColor": "#BFAE31",
       "ListsColor": "#67AEFF",
-      "BoldColor": "#FFDF5A",
-      "ItalicColor": "#FFDF5A",
+      "BoldColor": "#FFED79",
+      "ItalicColor": "#FFED79",
       "LinksColor": "#1DB4FF",
-      "CodeBlocksColor": "#FFDF5A",
-      "CommentsColor": "#00C600",
-      "BlockQuotesColor": "#00C600",
+      "CodeBlocksColor": "#FFED79",
+      "CommentsColor": "#97E008",
+      "BlockQuotesColor": "#97E008",
       "HTMLColor": "#1DB4FF",
       "EnableSyntaxHighlighting": true
     },
     "Typescript": {
       "KeywordsColor": "#67AEFF",
       "StringsColor": "#FFAA7C",
-      "CommentsColor": "#00C600",
+      "CommentsColor": "#97E008",
       "EnableSyntaxHighlighting": true,
       "ApplySmartIndentWhileTyping": true
     },
     "JSON": {
       "KeywordsColor": "#67AEFF",
       "StringsColor": "#FFAA7C",
-      "CommentsColor": "#00C600",
+      "CommentsColor": "#97E008",
       "EnableSyntaxHighlighting": true,
       "ApplySmartIndentWhileTyping": true
     },
     "Python": {
       "KeywordsColor": "#67AEFF",
       "StringsColor": "#FFAA7C",
-      "CommentsColor": "#00C600",
+      "CommentsColor": "#97E008",
       "ErrorColor": "#FE8167",
       "EnableSyntaxHighlighting": true,
       "ApplySmartIndentWhileTyping": true
@@ -142,31 +142,31 @@
     "YAML": {
       "KeysColor": "#67AEFF",
       "StringsColor": "#FFAA7C",
-      "CommentsColor": "#00C600",
-      "NumbersAndKeywordsColor": "#E19E00",
+      "CommentsColor": "#97E008",
+      "NumbersAndKeywordsColor": "#BFAE31",
       "EnableSyntaxHighlighting": true,
       "ApplySmartIndentWhileTyping": true
     },
     "TLC": {
       "CommandsColor": "#67AEFF",
-      "CommentsColor": "#00C600",
+      "CommentsColor": "#97E008",
       "CStringsColor": "#FFAA7C",
-      "MacroColor": "#FFABFD",
+      "MacroColor": "#F9AFFA",
       "EnableSyntaxHighlighting": true,
       "ApplySmartIndentWhileTyping": true
     },
     "Verilog": {
       "KeywordsColor": "#67AEFF",
-      "CommentsColor": "#00C600",
+      "CommentsColor": "#97E008",
       "StringsColor": "#FFAA7C",
-      "OperatorsColor": "#E19E00",
+      "OperatorsColor": "#BFAE31",
       "EnableSyntaxHighlighting": true
     },
     "VHDL": {
       "KeywordsColor": "#67AEFF",
-      "CommentsColor": "#00C600",
+      "CommentsColor": "#97E008",
       "StringsColor": "#FFAA7C",
-      "OperatorsColor": "#E19E00",
+      "OperatorsColor": "#BFAE31",
       "EnableSyntaxHighlighting": true
     }
   }

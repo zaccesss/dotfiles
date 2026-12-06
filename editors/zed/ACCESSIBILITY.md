@@ -7,7 +7,7 @@ The theme puts contrast first and stays fixed on `Zacess Deep Contrast Dark` unt
 
 ## Vision
 
-- The theme is `Zacess Deep Contrast Dark` from the Zacess Themes extension: white text on pure black at 21:1 with deep, fully saturated colours, every syntax colour at 9.0:1 or more. Keywords are blue (`#67aeff`, 9.1:1) and bold, comments green (`#00c600`, 9.1:1) and italic, strings orange (`#ffaa7c`, 11.3:1). The focused element gets a yellow outline and frames are cyan.
+- The theme is `Zacess Deep Contrast Dark` from the Zacess Themes extension: white text on pure black at 21:1 with deep, fully saturated colours, every syntax colour at 9.0:1 or more. Keywords are blue (`#67aeff`, 9.1:1) and bold, comments green (`#97e008`, 12.9:1) and italic, strings orange (`#ffaa7c`, 11.3:1). The focused element gets a yellow outline and frames are cyan.
 - `Zacess Deep Contrast Light`, its light counterpart, is black on white with vivid colours at 7.7:1 or more. It is the `light` theme in `settings.json`, used when `theme.mode` is `light` or `system`.
 - All ten Zacess themes, plus the High Contrast Themes extension's dark themes, are in the theme picker. The full measured tables are in the [Zacess Themes accessibility statement](https://github.com/zacesshq/themes/blob/main/ACCESSIBILITY.md).
 - Git changes in the gutter have a shape as well as a colour (a bar for added and modified lines, a triangle for a deletion) and the current line is marked across the text and the gutter.

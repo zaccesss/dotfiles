@@ -7,107 +7,107 @@
   "ShowRightHandTextLimitLine": true,
   "RightHandTextLimitLineColor": "#8A8A8A",
   "MATLABSyntaxHighlightingColors": {
-    "KeywordsColor": "#59029F",
+    "KeywordsColor": "#030091",
     "CommentsColor": "#97016B",
-    "StringsColor": "#004A0E",
-    "UnterminatedStringsColor": "#810005",
-    "SystemCommandsColor": "#5E003C",
-    "ValidationSectionsColor": "#003737",
-    "SyntaxErrorsColor": "#810005",
+    "StringsColor": "#264607",
+    "UnterminatedStringsColor": "#6B0422",
+    "SystemCommandsColor": "#6B0243",
+    "ValidationSectionsColor": "#014353",
+    "SyntaxErrorsColor": "#6B0422",
     "EnableSyntaxHighlighting": true,
     "ApplySmartIndentWhileTyping": true
   },
   "MATLABOutputColors": {
-    "ErrorTextColor": "#810005",
-    "WarningTextColor": "#4C1B00",
+    "ErrorTextColor": "#6B0422",
+    "WarningTextColor": "#431301",
     "HyperlinksInCommandWindowColor": "#0049A3"
   },
   "ProgrammingTools": {
     "CodeAnalyzerColors": {
-      "WarningsColor": "#4C1B00",
+      "WarningsColor": "#431301",
       "InfoColor": "#0049A3",
       "AutofixHighlight": true,
       "AutofixHighlightColor": "#D6DDE8"
     },
     "VariableAndFunctionColors": {
       "VariablesWithSharedScope": true,
-      "VariablesWithSharedScopeColor": "#003737",
+      "VariablesWithSharedScopeColor": "#014353",
       "AutomaticallyHighlight": true,
       "AutomaticallyHighlightColor": "#9BC3FF"
     }
   },
   "OtherLanguages": {
     "C": {
-      "KeywordsColor": "#59029F",
+      "KeywordsColor": "#030091",
       "CommentsColor": "#97016B",
-      "StringsColor": "#004A0E",
-      "PreprocessorColor": "#5E003C",
-      "CharactersColor": "#004A0E",
+      "StringsColor": "#264607",
+      "PreprocessorColor": "#6B0243",
+      "CharactersColor": "#264607",
       "EnableSyntaxHighlighting": true,
       "ApplySmartIndentWhileTyping": true
     },
     "Cpp": {
-      "KeywordsColor": "#59029F",
+      "KeywordsColor": "#030091",
       "CommentsColor": "#97016B",
-      "StringsColor": "#004A0E",
-      "PreprocessorColor": "#5E003C",
-      "CharactersColor": "#004A0E",
+      "StringsColor": "#264607",
+      "PreprocessorColor": "#6B0243",
+      "CharactersColor": "#264607",
       "EnableSyntaxHighlighting": true,
       "ApplySmartIndentWhileTyping": true
     },
     "XML": {
-      "AttributeNameColor": "#003737",
-      "AttributeValueColor": "#004A0E",
-      "CDATASectionColor": "#004A0E",
-      "CharacterColor": "#004A0E",
+      "AttributeNameColor": "#014353",
+      "AttributeValueColor": "#264607",
+      "CDATASectionColor": "#264607",
+      "CharacterColor": "#264607",
       "CommentColor": "#97016B",
-      "DOCTYPEDeclarationColor": "#5E003C",
-      "ErrorColor": "#810005",
-      "TagColor": "#59029F",
-      "ProcessingInstructionColor": "#5E003C",
+      "DOCTYPEDeclarationColor": "#6B0243",
+      "ErrorColor": "#6B0422",
+      "TagColor": "#030091",
+      "ProcessingInstructionColor": "#6B0243",
       "EnableSyntaxHighlighting": true,
       "ApplySmartIndentWhileTyping": true
     },
     "HTML": {
-      "AttributeNameColor": "#003737",
-      "AttributeValueColor": "#004A0E",
-      "CDATASectionColor": "#004A0E",
-      "CharacterColor": "#004A0E",
+      "AttributeNameColor": "#014353",
+      "AttributeValueColor": "#264607",
+      "CDATASectionColor": "#264607",
+      "CharacterColor": "#264607",
       "CommentColor": "#97016B",
-      "DOCTYPEDeclarationColor": "#5E003C",
-      "ErrorColor": "#810005",
-      "TagColor": "#59029F",
-      "ProcessingInstructionColor": "#5E003C",
+      "DOCTYPEDeclarationColor": "#6B0243",
+      "ErrorColor": "#6B0422",
+      "TagColor": "#030091",
+      "ProcessingInstructionColor": "#6B0243",
       "EnableSyntaxHighlighting": true,
       "ApplySmartIndentWhileTyping": true
     },
     "Simscape": {
-      "KeywordsColor": "#59029F",
+      "KeywordsColor": "#030091",
       "CommentsColor": "#97016B",
-      "StringsColor": "#004A0E",
-      "UnterminatedStringsColor": "#810005",
+      "StringsColor": "#264607",
+      "UnterminatedStringsColor": "#6B0422",
       "EnableSyntaxHighlighting": true,
       "ApplySmartIndentWhileTyping": true
     },
     "Java": {
-      "KeywordsColor": "#59029F",
+      "KeywordsColor": "#030091",
       "CommentsColor": "#97016B",
-      "StringsColor": "#004A0E",
-      "CharactersColor": "#004A0E",
+      "StringsColor": "#264607",
+      "CharactersColor": "#264607",
       "EnableSyntaxHighlighting": true,
       "ApplySmartIndentWhileTyping": true
     },
     "Javascript": {
-      "KeywordsColor": "#59029F",
+      "KeywordsColor": "#030091",
       "CommentsColor": "#97016B",
-      "StringsColor": "#004A0E",
+      "StringsColor": "#264607",
       "EnableSyntaxHighlighting": true,
       "ApplySmartIndentWhileTyping": true
     },
     "Markdown": {
       "HeadingsColor": "#0049A3",
-      "HorizontalRuleColor": "#4C1B00",
-      "ListsColor": "#59029F",
+      "HorizontalRuleColor": "#431301",
+      "ListsColor": "#030091",
       "BoldColor": "#0049A3",
       "ItalicColor": "#0049A3",
       "LinksColor": "#0049A3",
@@ -118,55 +118,55 @@
       "EnableSyntaxHighlighting": true
     },
     "Typescript": {
-      "KeywordsColor": "#59029F",
-      "StringsColor": "#004A0E",
+      "KeywordsColor": "#030091",
+      "StringsColor": "#264607",
       "CommentsColor": "#97016B",
       "EnableSyntaxHighlighting": true,
       "ApplySmartIndentWhileTyping": true
     },
     "JSON": {
-      "KeywordsColor": "#59029F",
-      "StringsColor": "#004A0E",
+      "KeywordsColor": "#030091",
+      "StringsColor": "#264607",
       "CommentsColor": "#97016B",
       "EnableSyntaxHighlighting": true,
       "ApplySmartIndentWhileTyping": true
     },
     "Python": {
-      "KeywordsColor": "#59029F",
-      "StringsColor": "#004A0E",
+      "KeywordsColor": "#030091",
+      "StringsColor": "#264607",
       "CommentsColor": "#97016B",
-      "ErrorColor": "#810005",
+      "ErrorColor": "#6B0422",
       "EnableSyntaxHighlighting": true,
       "ApplySmartIndentWhileTyping": true
     },
     "YAML": {
-      "KeysColor": "#59029F",
-      "StringsColor": "#004A0E",
+      "KeysColor": "#030091",
+      "StringsColor": "#264607",
       "CommentsColor": "#97016B",
-      "NumbersAndKeywordsColor": "#4C1B00",
+      "NumbersAndKeywordsColor": "#431301",
       "EnableSyntaxHighlighting": true,
       "ApplySmartIndentWhileTyping": true
     },
     "TLC": {
-      "CommandsColor": "#59029F",
+      "CommandsColor": "#030091",
       "CommentsColor": "#97016B",
-      "CStringsColor": "#004A0E",
-      "MacroColor": "#5E003C",
+      "CStringsColor": "#264607",
+      "MacroColor": "#6B0243",
       "EnableSyntaxHighlighting": true,
       "ApplySmartIndentWhileTyping": true
     },
     "Verilog": {
-      "KeywordsColor": "#59029F",
+      "KeywordsColor": "#030091",
       "CommentsColor": "#97016B",
-      "StringsColor": "#004A0E",
-      "OperatorsColor": "#4C1B00",
+      "StringsColor": "#264607",
+      "OperatorsColor": "#431301",
       "EnableSyntaxHighlighting": true
     },
     "VHDL": {
-      "KeywordsColor": "#59029F",
+      "KeywordsColor": "#030091",
       "CommentsColor": "#97016B",
-      "StringsColor": "#004A0E",
-      "OperatorsColor": "#4C1B00",
+      "StringsColor": "#264607",
+      "OperatorsColor": "#431301",
       "EnableSyntaxHighlighting": true
     }
   }

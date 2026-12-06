@@ -3,29 +3,29 @@
   "settings": {
     "matlab.appearance.MATLABTheme": "Dark",
     "matlab.colors.KeywordColor": [
-      211,
-      189,
-      255
+      234,
+      201,
+      253
     ],
     "matlab.colors.CommentColor": [
-      128,
-      194,
-      1
+      143,
+      193,
+      60
     ],
     "matlab.colors.StringColor": [
-      30,
-      230,
-      70
+      146,
+      225,
+      24
     ],
     "matlab.colors.SystemCommandColor": [
-      255,
-      210,
-      230
+      251,
+      224,
+      253
     ],
     "matlab.colors.ValidationSectionColor": [
-      3,
-      222,
-      221
+      35,
+      223,
+      208
     ],
     "matlab.colors.UnterminatedStringColor": [
       255,
@@ -63,9 +63,9 @@
       255
     ],
     "matlab.colors.programmingtools.VariablesWithSharedScopeColor": [
-      3,
-      222,
-      221
+      35,
+      223,
+      208
     ],
     "matlab.colors.programmingtools.VariableHighlightColor": [
       0,

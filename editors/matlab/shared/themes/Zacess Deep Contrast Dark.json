@@ -8,9 +8,9 @@
       255
     ],
     "matlab.colors.CommentColor": [
-      0,
-      198,
-      0
+      151,
+      224,
+      8
     ],
     "matlab.colors.StringColor": [
       255,
@@ -18,9 +18,9 @@
       124
     ],
     "matlab.colors.SystemCommandColor": [
-      255,
-      171,
-      253
+      249,
+      175,
+      250
     ],
     "matlab.colors.ValidationSectionColor": [
       0,
@@ -43,9 +43,9 @@
       103
     ],
     "matlab.colors.commandwindow.WarningColor": [
-      225,
-      158,
-      0
+      191,
+      174,
+      49
     ],
     "matlab.colors.commandwindow.HyperlinkColor": [
       29,
@@ -53,9 +53,9 @@
       255
     ],
     "matlab.colors.programmingtools.CodeAnalyzerWarningColor": [
-      225,
-      158,
-      0
+      191,
+      174,
+      49
     ],
     "matlab.colors.programmingtools.CodeAnalyzerInfoColor": [
       29,

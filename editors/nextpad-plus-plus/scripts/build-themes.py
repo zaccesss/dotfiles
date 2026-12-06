@@ -21,8 +21,8 @@ import sys
 import urllib.request
 import xml.etree.ElementTree as ET
 
-PALETTE_URL = "https://raw.githubusercontent.com/zacesshq/themes/v1.0.0/palette/zacess.json"
-PALETTE_SHA256 = "7fd99f1a321df8270c32fa1eac2a6d27dbf5fc3bdf923756a2a8bc52669607a6"
+PALETTE_URL = "https://raw.githubusercontent.com/zacesshq/themes/v1.1.0/palette/zacess.json"
+PALETTE_SHA256 = "448aa2cf53b2fde4106889f58d20473f144fc97c9df32dd709ca9e2bb57cc2f9"
 MODEL = pathlib.Path("/Applications/Nextpad++.app/Contents/Resources/stylers.model.xml")
 ORDER = ["deep-contrast-dark", "deep-contrast-light", "high-contrast-dark", "high-contrast-light",
          "dark", "light", "cream", "yellow-on-black", "warm-dark", "warm-light"]

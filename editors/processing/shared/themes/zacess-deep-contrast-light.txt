@@ -56,7 +56,7 @@ status.notice.bgcolor = #FFFFFF
 status.error.fgcolor = #FFFFFF
 status.error.bgcolor = #AA0000
 status.warning.fgcolor = #FFFFFF
-status.warning.bgcolor = #642600
+status.warning.bgcolor = #571B02
 
 ## Tabs above the editor
 header.text.selected.color = #000000
@@ -112,9 +112,9 @@ editor.gutter.text.active.alpha = 100
 editor.gutter.text.inactive.alpha = 100
 editor.gutter.highlight.color = #C8DEBD
 editor.error.underline.color = #AA0000
-editor.warning.underline.color = #642600
+editor.warning.underline.color = #571B02
 editor.column.error.color = #AA0000
-editor.column.warning.color = #642600
+editor.column.warning.color = #571B02
 
 ## Errors table
 errors.header.bgcolor = #FFFFFF
@@ -127,7 +127,7 @@ errors.selection.bgcolor = #FFBCFA
 errors.selection.error.bgcolor = #FFBCFA
 errors.selection.warning.bgcolor = #FFBCFA
 errors.indicator.error.color = #AA0000
-errors.indicator.warning.color = #642600
+errors.indicator.warning.color = #571B02
 
 ## Contribution Manager
 manager.tab.selected.color = #FFFFFF
@@ -184,24 +184,24 @@ manager.progress.incomplete.fgcolor = #000000
 manager.progress.incomplete.bgcolor = #FFFFFF
 
 ## Syntax: Java keywords, control flow, the API, types and constants
-editor.token.function1.style = #824100,plain
-editor.token.function2.style = #824100,plain
-editor.token.function3.style = #950094,bold
-editor.token.function4.style = #824100,bold
+editor.token.function1.style = #7B3839,plain
+editor.token.function2.style = #7B3839,plain
+editor.token.function3.style = #580083,bold
+editor.token.function4.style = #7B3839,bold
 editor.token.keyword1.style = #002EC2,bold
-editor.token.keyword2.style = #2E0078,plain
-editor.token.keyword3.style = #950094,bold
+editor.token.keyword2.style = #28017C,plain
+editor.token.keyword3.style = #580083,bold
 editor.token.keyword4.style = #A3005F,plain
 editor.token.keyword5.style = #003A39,plain
-editor.token.keyword6.style = #950094,bold
-editor.token.literal1.style = #870000,plain
+editor.token.keyword6.style = #580083,bold
+editor.token.literal1.style = #6E0116,plain
 editor.token.literal2.style = #A3005F,plain
 editor.token.operator.style = #000000,plain
 editor.token.label.style = #2E0078,bold
-editor.token.comment1.style = #006108,plain
-editor.token.comment2.style = #006108,plain
+editor.token.comment1.style = #285D11,plain
+editor.token.comment2.style = #285D11,plain
 editor.token.invalid.style = #AA0000,bold
 editor.completion.class.color = #003A39
-editor.completion.field.color = #2E0078
+editor.completion.field.color = #28017C
 editor.completion.local.color = #000000
-editor.completion.method.color = #824100
+editor.completion.method.color = #7B3839
