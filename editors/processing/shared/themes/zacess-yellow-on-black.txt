@@ -54,7 +54,7 @@ toolbar.button.debug.selected.stroke = none
 status.notice.fgcolor = #FFEB3B
 status.notice.bgcolor = #0D0D0D
 status.error.fgcolor = #000000
-status.error.bgcolor = #FFBEB5
+status.error.bgcolor = #FAB7AF
 status.warning.fgcolor = #000000
 status.warning.bgcolor = #FFD8AB
 
@@ -84,7 +84,7 @@ footer.updates.indicator.text.color = #000000
 ## Console
 console.color = #000000
 console.output.color = #FFEB3B
-console.error.color = #FFBEB5
+console.error.color = #FAB7AF
 console.scrollbar.thumb.enabled.color = #7A7A7A
 console.scrollbar.thumb.rollover.color = #E6E6E6
 console.scrollbar.thumb.pressed.color = #E6E6E6
@@ -111,9 +111,9 @@ editor.gutter.text.color = #FFEB3B
 editor.gutter.text.active.alpha = 100
 editor.gutter.text.inactive.alpha = 100
 editor.gutter.highlight.color = #262626
-editor.error.underline.color = #FFBEB5
+editor.error.underline.color = #FAB7AF
 editor.warning.underline.color = #FFD8AB
-editor.column.error.color = #FFBEB5
+editor.column.error.color = #FAB7AF
 editor.column.warning.color = #FFD8AB
 
 ## Errors table
@@ -126,7 +126,7 @@ errors.selection.fgcolor = #FFEB3B
 errors.selection.bgcolor = #024B4E
 errors.selection.error.bgcolor = #024B4E
 errors.selection.warning.bgcolor = #024B4E
-errors.indicator.error.color = #FFBEB5
+errors.indicator.error.color = #FAB7AF
 errors.indicator.warning.color = #FFD8AB
 
 ## Contribution Manager
@@ -184,24 +184,24 @@ manager.progress.incomplete.fgcolor = #FFEB3B
 manager.progress.incomplete.bgcolor = #0D0D0D
 
 ## Syntax: Java keywords, control flow, the API, types and constants
-editor.token.function1.style = #88C3FF,plain
-editor.token.function2.style = #88C3FF,plain
-editor.token.function3.style = #0CEDF6,bold
-editor.token.function4.style = #88C3FF,bold
+editor.token.function1.style = #90CBFE,plain
+editor.token.function2.style = #90CBFE,plain
+editor.token.function3.style = #3DF7FD,bold
+editor.token.function4.style = #90CBFE,bold
 editor.token.keyword1.style = #FFFFFF,bold
 editor.token.keyword2.style = #FFFFFF,plain
-editor.token.keyword3.style = #0CEDF6,bold
-editor.token.keyword4.style = #FFA77E,plain
-editor.token.keyword5.style = #E5C7FF,plain
-editor.token.keyword6.style = #0CEDF6,bold
-editor.token.literal1.style = #43F480,plain
-editor.token.literal2.style = #FFA77E,plain
+editor.token.keyword3.style = #3DF7FD,bold
+editor.token.keyword4.style = #F8A17A,plain
+editor.token.keyword5.style = #C9A7D5,plain
+editor.token.keyword6.style = #3DF7FD,bold
+editor.token.literal1.style = #7CFD8C,plain
+editor.token.literal2.style = #F8A17A,plain
 editor.token.operator.style = #FFEB3B,plain
 editor.token.label.style = #FFFFFF,bold
 editor.token.comment1.style = #88C200,plain
 editor.token.comment2.style = #88C200,plain
 editor.token.invalid.style = #FFA59D,bold
-editor.completion.class.color = #E5C7FF
+editor.completion.class.color = #C9A7D5
 editor.completion.field.color = #FFFFFF
 editor.completion.local.color = #FFEB3B
-editor.completion.method.color = #88C3FF
+editor.completion.method.color = #90CBFE

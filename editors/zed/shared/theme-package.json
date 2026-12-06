@@ -1,7 +1,7 @@
 {
   "name": "zacess-themes",
-  "version": "1.0.0",
-  "source": "https://github.com/zacesshq/themes/blob/v1.0.0/editors/zed/themes/zacess.json",
+  "version": "1.1.0",
+  "source": "https://github.com/zacesshq/themes/blob/v1.1.0/editors/zed/themes/zacess.json",
   "file": "zacess.json",
   "themes": [
     "Zacess Deep Contrast Dark",

@@ -23,7 +23,7 @@
     },
     {
       "style_index": "1",
-      "foreground_color": "-16752376",
+      "foreground_color": "-14131951",
       "background_color": "null",
       "font_style": "2",
       "effect": "0",
@@ -32,7 +32,7 @@
     },
     {
       "style_index": "2",
-      "foreground_color": "-16752376",
+      "foreground_color": "-14131951",
       "background_color": "null",
       "font_style": "2",
       "effect": "0",
@@ -41,7 +41,7 @@
     },
     {
       "style_index": "3",
-      "foreground_color": "-7929856",
+      "foreground_color": "-9567978",
       "background_color": "null",
       "font_style": "0",
       "effect": "0",
@@ -86,7 +86,7 @@
     },
     {
       "style_index": "8",
-      "foreground_color": "-7012204",
+      "foreground_color": "-11009917",
       "background_color": "null",
       "font_style": "1",
       "effect": "0",
@@ -127,7 +127,7 @@
       "font_style": "0",
       "effect": "0",
       "effect_color": "null",
-      "stripe_color": "-10213888"
+      "stripe_color": "-11068670"
     },
     {
       "style_index": "13",
@@ -158,7 +158,7 @@
     },
     {
       "style_index": "16",
-      "foreground_color": "-13762440",
+      "foreground_color": "-14155396",
       "background_color": "null",
       "font_style": "2",
       "effect": "0",
@@ -167,7 +167,7 @@
     },
     {
       "style_index": "17",
-      "foreground_color": "-7929856",
+      "foreground_color": "-9567978",
       "background_color": "null",
       "font_style": "2",
       "effect": "0",
@@ -194,7 +194,7 @@
     },
     {
       "style_index": "20",
-      "foreground_color": "-7012204",
+      "foreground_color": "-11009917",
       "background_color": "null",
       "font_style": "2",
       "effect": "0",

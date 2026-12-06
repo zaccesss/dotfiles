@@ -3,9 +3,9 @@
   "settings": {
     "matlab.appearance.MATLABTheme": "Dark",
     "matlab.colors.KeywordColor": [
-      245,
-      196,
-      0
+      240,
+      248,
+      127
     ],
     "matlab.colors.CommentColor": [
       199,
@@ -13,9 +13,9 @@
       4
     ],
     "matlab.colors.StringColor": [
-      32,
-      254,
-      52
+      130,
+      245,
+      29
     ],
     "matlab.colors.SystemCommandColor": [
       255,
@@ -23,9 +23,9 @@
       240
     ],
     "matlab.colors.ValidationSectionColor": [
-      0,
-      244,
-      224
+      40,
+      246,
+      203
     ],
     "matlab.colors.UnterminatedStringColor": [
       255,
@@ -43,9 +43,9 @@
       148
     ],
     "matlab.colors.commandwindow.WarningColor": [
-      255,
-      178,
-      122
+      239,
+      162,
+      103
     ],
     "matlab.colors.commandwindow.HyperlinkColor": [
       143,
@@ -53,9 +53,9 @@
       255
     ],
     "matlab.colors.programmingtools.CodeAnalyzerWarningColor": [
-      255,
-      178,
-      122
+      239,
+      162,
+      103
     ],
     "matlab.colors.programmingtools.CodeAnalyzerInfoColor": [
       143,
@@ -63,9 +63,9 @@
       255
     ],
     "matlab.colors.programmingtools.VariablesWithSharedScopeColor": [
-      0,
-      244,
-      224
+      40,
+      246,
+      203
     ],
     "matlab.colors.programmingtools.VariableHighlightColor": [
       191,

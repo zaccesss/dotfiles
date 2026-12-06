@@ -41,7 +41,7 @@
     },
     {
       "style_index": "3",
-      "foreground_color": "-16755432",
+      "foreground_color": "-13152768",
       "background_color": "null",
       "font_style": "0",
       "effect": "0",
@@ -50,7 +50,7 @@
     },
     {
       "style_index": "4",
-      "foreground_color": "-11395584",
+      "foreground_color": "-11657984",
       "background_color": "null",
       "font_style": "0",
       "effect": "0",
@@ -68,7 +68,7 @@
     },
     {
       "style_index": "6",
-      "foreground_color": "-11861871",
+      "foreground_color": "-11337583",
       "background_color": "null",
       "font_style": "1",
       "effect": "0",
@@ -86,7 +86,7 @@
     },
     {
       "style_index": "8",
-      "foreground_color": "-7733178",
+      "foreground_color": "-7471028",
       "background_color": "null",
       "font_style": "1",
       "effect": "0",
@@ -117,8 +117,8 @@
       "background_color": "null",
       "font_style": "0",
       "effect": "2",
-      "effect_color": "-7667712",
-      "stripe_color": "-7667712"
+      "effect_color": "-7532993",
+      "stripe_color": "-7532993"
     },
     {
       "style_index": "12",
@@ -167,7 +167,7 @@
     },
     {
       "style_index": "17",
-      "foreground_color": "-16755432",
+      "foreground_color": "-13152768",
       "background_color": "null",
       "font_style": "2",
       "effect": "0",
@@ -176,7 +176,7 @@
     },
     {
       "style_index": "18",
-      "foreground_color": "-11395584",
+      "foreground_color": "-11657984",
       "background_color": "null",
       "font_style": "2",
       "effect": "0",
@@ -185,7 +185,7 @@
     },
     {
       "style_index": "19",
-      "foreground_color": "-11861871",
+      "foreground_color": "-11337583",
       "background_color": "null",
       "font_style": "2",
       "effect": "0",
@@ -194,7 +194,7 @@
     },
     {
       "style_index": "20",
-      "foreground_color": "-7733178",
+      "foreground_color": "-7471028",
       "background_color": "null",
       "font_style": "2",
       "effect": "0",

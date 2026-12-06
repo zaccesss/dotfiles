@@ -41,7 +41,7 @@
     },
     {
       "style_index": "3",
-      "foreground_color": "-5522833",
+      "foreground_color": "-6242953",
       "background_color": "null",
       "font_style": "0",
       "effect": "0",
@@ -50,7 +50,7 @@
     },
     {
       "style_index": "4",
-      "foreground_color": "-1264424",
+      "foreground_color": "-2966289",
       "background_color": "null",
       "font_style": "0",
       "effect": "0",
@@ -68,7 +68,7 @@
     },
     {
       "style_index": "6",
-      "foreground_color": "-615052",
+      "foreground_color": "-156610",
       "background_color": "null",
       "font_style": "1",
       "effect": "0",
@@ -86,7 +86,7 @@
     },
     {
       "style_index": "8",
-      "foreground_color": "-20544",
+      "foreground_color": "-217142",
       "background_color": "null",
       "font_style": "1",
       "effect": "0",
@@ -117,8 +117,8 @@
       "background_color": "null",
       "font_style": "0",
       "effect": "2",
-      "effect_color": "-218975",
-      "stripe_color": "-218975"
+      "effect_color": "-679522",
+      "stripe_color": "-679522"
     },
     {
       "style_index": "12",
@@ -167,7 +167,7 @@
     },
     {
       "style_index": "17",
-      "foreground_color": "-5522833",
+      "foreground_color": "-6242953",
       "background_color": "null",
       "font_style": "2",
       "effect": "0",
@@ -176,7 +176,7 @@
     },
     {
       "style_index": "18",
-      "foreground_color": "-1264424",
+      "foreground_color": "-2966289",
       "background_color": "null",
       "font_style": "2",
       "effect": "0",
@@ -185,7 +185,7 @@
     },
     {
       "style_index": "19",
-      "foreground_color": "-615052",
+      "foreground_color": "-156610",
       "background_color": "null",
       "font_style": "2",
       "effect": "0",
@@ -194,7 +194,7 @@
     },
     {
       "style_index": "20",
-      "foreground_color": "-20544",
+      "foreground_color": "-217142",
       "background_color": "null",
       "font_style": "2",
       "effect": "0",

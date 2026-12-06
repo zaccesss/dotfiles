@@ -23,7 +23,7 @@
     },
     {
       "style_index": "1",
-      "foreground_color": "-8338943",
+      "foreground_color": "-7356100",
       "background_color": "null",
       "font_style": "2",
       "effect": "0",
@@ -32,7 +32,7 @@
     },
     {
       "style_index": "2",
-      "foreground_color": "-8338943",
+      "foreground_color": "-7356100",
       "background_color": "null",
       "font_style": "2",
       "effect": "0",
@@ -41,7 +41,7 @@
     },
     {
       "style_index": "3",
-      "foreground_color": "-14752186",
+      "foreground_color": "-7151336",
       "background_color": "null",
       "font_style": "0",
       "effect": "0",
@@ -68,7 +68,7 @@
     },
     {
       "style_index": "6",
-      "foreground_color": "-2900481",
+      "foreground_color": "-1390083",
       "background_color": "null",
       "font_style": "1",
       "effect": "0",
@@ -77,7 +77,7 @@
     },
     {
       "style_index": "7",
-      "foreground_color": "-16523555",
+      "foreground_color": "-14426160",
       "background_color": "null",
       "font_style": "0",
       "effect": "0",
@@ -86,7 +86,7 @@
     },
     {
       "style_index": "8",
-      "foreground_color": "-11546",
+      "foreground_color": "-270083",
       "background_color": "null",
       "font_style": "1",
       "effect": "0",
@@ -127,7 +127,7 @@
       "font_style": "0",
       "effect": "0",
       "effect_color": "null",
-      "stripe_color": "-1195919"
+      "stripe_color": "-1461158"
     },
     {
       "style_index": "13",
@@ -149,7 +149,7 @@
     },
     {
       "style_index": "15",
-      "foreground_color": "-16523555",
+      "foreground_color": "-14426160",
       "background_color": "null",
       "font_style": "2",
       "effect": "0",
@@ -167,7 +167,7 @@
     },
     {
       "style_index": "17",
-      "foreground_color": "-14752186",
+      "foreground_color": "-7151336",
       "background_color": "null",
       "font_style": "2",
       "effect": "0",
@@ -185,7 +185,7 @@
     },
     {
       "style_index": "19",
-      "foreground_color": "-2900481",
+      "foreground_color": "-1390083",
       "background_color": "null",
       "font_style": "2",
       "effect": "0",
@@ -194,7 +194,7 @@
     },
     {
       "style_index": "20",
-      "foreground_color": "-11546",
+      "foreground_color": "-270083",
       "background_color": "null",
       "font_style": "2",
       "effect": "0",
