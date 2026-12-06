@@ -14,7 +14,7 @@ set_gsetting() {
     local key="$2"
     local value="$3"
 
-    if gsettings list-keys "$schema" 2>/dev/null | grep -Fxq "$key"; then
+    if grep -Fxq "$key" < <(gsettings list-keys "$schema" 2>/dev/null); then
         gsettings set "$schema" "$key" "$value"
     fi
 }

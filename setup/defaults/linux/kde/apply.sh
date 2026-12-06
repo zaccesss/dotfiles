@@ -13,7 +13,7 @@ for theme in "$HERE"/look-and-feel/*; do
     # the previews, splash and logout screens come from Breeze itself
     base=org.kde.breeze.desktop; [[ "$theme" == *dark* ]] && base=org.kde.breezedark.desktop
     dest="$HOME/.local/share/plasma/look-and-feel/$(basename "$theme")"
-    rm -rf "$dest"; cp -r "/usr/share/plasma/look-and-feel/$base" "$dest"; rm -rf "$dest/contents/layouts"
+    rm -rf "$dest"; cp -R "/usr/share/plasma/look-and-feel/$base" "$dest"; rm -rf "$dest/contents/layouts"
     cp "$theme/metadata.json" "$dest/"; cp "$theme/contents/defaults" "$dest/contents/"
 done
 kwriteconfig6 --file kdeglobals --group KDE --key AutomaticLookAndFeel true
