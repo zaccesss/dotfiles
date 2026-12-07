@@ -1,8 +1,8 @@
 {
   "name": "zacess-themes",
-  "version": "1.2.0",
-  "url": "https://github.com/zacesshq/themes/releases/download/v1.2.0/zacess-themes-1.2.0.vsix",
-  "sha256": "012efb5d0743be14a30b150ff55a1bedf1981e41cb1d963d07cb742e0b68b82e",
+  "version": "1.3.0",
+  "url": "https://github.com/zacesshq/themes/releases/download/v1.3.0/zacess-themes-1.3.0.vsix",
+  "sha256": "0922c4fe7ac1e6d7db5ef0b283d4635b35332b053c3ce88200e4ef120392f5a8",
   "themes": [
     "Zacess Deep Contrast Dark",
     "Zacess Deep Contrast Light",

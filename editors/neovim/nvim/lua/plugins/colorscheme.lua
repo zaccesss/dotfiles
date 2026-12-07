@@ -4,7 +4,7 @@
 return {
 	{
 		"zacesshq/zacess.nvim",
-		version = "1.2.0",
+		version = "1.3.0",
 		lazy = false,
 		priority = 1000,
 		config = function()
