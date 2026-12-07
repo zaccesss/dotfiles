@@ -19,7 +19,7 @@ The font size already in `vivado.xml` is kept. That `vivado.xml` holds the **Too
 
 ## The themes
 
-[`scripts/build-themes.py`](scripts/build-themes.py) builds [`shared/themes/`](shared/themes/) from the palette of [Zacess Themes](https://github.com/zacesshq/themes) 1.1.0, downloaded and checked against its SHA-256 digest. Each theme is a small JSON file holding the editor colours and the 21 syntax styles. The token order follows the jEdit text area Vivado's editor descends from:
+[`scripts/build-themes.py`](scripts/build-themes.py) builds [`shared/themes/`](shared/themes/) from the palette of [Zacess Themes](https://github.com/zacesshq/themes) 1.2.0, downloaded and checked against its SHA-256 digest. Each theme is a small JSON file holding the editor colours and the 21 syntax styles. The token order follows the jEdit text area Vivado's editor descends from:
 
 | Style | Token | Zacess colour |
 | --- | --- | --- |
