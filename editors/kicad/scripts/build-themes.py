@@ -19,8 +19,8 @@ import pathlib
 import sys
 import urllib.request
 
-PALETTE_URL = "https://raw.githubusercontent.com/zacesshq/themes/v1.2.0/palette/zacess.json"
-PALETTE_SHA256 = "8fcdca76cbff1f1e7dd62478f1fcacbb3dcf0b834b145b3ed73d0f92269c5d7d"
+PALETTE_URL = "https://raw.githubusercontent.com/zacesshq/themes/v1.3.0/palette/zacess.json"
+PALETTE_SHA256 = "f6eedea70484678d91bf1ece0e64127f70f679e669257f3d0a342ff23d6d744b"
 # KiCad 10's colour settings schema version (colorsSchemaVersion in color_settings.cpp)
 SCHEMA_VERSION = 5
 ORDER = ["deep-contrast-dark", "deep-contrast-light", "high-contrast-dark", "high-contrast-light",

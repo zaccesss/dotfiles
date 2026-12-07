@@ -1,35 +1,35 @@
 {
-  "version": "1.2.0",
+  "version": "1.3.0",
   "themes": [
     {
       "name": "zacess-obsidian",
       "folder": "Zacess",
-      "url": "https://github.com/zacesshq/themes/releases/download/v1.2.0/zacess-obsidian-1.2.0.zip",
-      "sha256": "fd26cc4e363b1804c0f3f1ff8d0244e136149f8a339ee8f27af438f894fb2c69"
+      "url": "https://github.com/zacesshq/themes/releases/download/v1.3.0/zacess-obsidian-1.3.0.zip",
+      "sha256": "d5baadde77756fb7dd3bddf0f29603acc465dd7c0af19b0a981b44ff19d44929"
     },
     {
       "name": "zacess-cream-obsidian",
       "folder": "Zacess Cream",
-      "url": "https://github.com/zacesshq/themes/releases/download/v1.2.0/zacess-cream-obsidian-1.2.0.zip",
-      "sha256": "ad2de3dec69bf9cc56d85ecf745a04c777e6c6680cf4532695ec2bc084109788"
+      "url": "https://github.com/zacesshq/themes/releases/download/v1.3.0/zacess-cream-obsidian-1.3.0.zip",
+      "sha256": "84dcb5e08702df94158c8bf406dcc2d910266472851b8bde5ffc95411c2f77ba"
     },
     {
       "name": "zacess-high-contrast-obsidian",
       "folder": "Zacess High Contrast",
-      "url": "https://github.com/zacesshq/themes/releases/download/v1.2.0/zacess-high-contrast-obsidian-1.2.0.zip",
-      "sha256": "a9124b318e0349ebcce4403e10472368f60994cd94982cffcdb79171441edda5"
+      "url": "https://github.com/zacesshq/themes/releases/download/v1.3.0/zacess-high-contrast-obsidian-1.3.0.zip",
+      "sha256": "7811cd090fc2a2d478b38c1ede5c9a0a0be4f979517031f385b075ec9b80b1dc"
     },
     {
       "name": "zacess-deep-contrast-obsidian",
       "folder": "Zacess Deep Contrast",
-      "url": "https://github.com/zacesshq/themes/releases/download/v1.2.0/zacess-deep-contrast-obsidian-1.2.0.zip",
-      "sha256": "db4a800690b4cd796015ff6715a3e2be78e89c63897657876d340f0b0ba8fea9"
+      "url": "https://github.com/zacesshq/themes/releases/download/v1.3.0/zacess-deep-contrast-obsidian-1.3.0.zip",
+      "sha256": "aadabb6a5e9760b5499d84166e4eb950dc5deea27fb8b2188bf51b86789ca1af"
     },
     {
       "name": "zacess-warm-obsidian",
       "folder": "Zacess Warm",
-      "url": "https://github.com/zacesshq/themes/releases/download/v1.2.0/zacess-warm-obsidian-1.2.0.zip",
-      "sha256": "b790bac7f58b6684359fa48a8ca088546af6af101f4a059c8c142b1497f91793"
+      "url": "https://github.com/zacesshq/themes/releases/download/v1.3.0/zacess-warm-obsidian-1.3.0.zip",
+      "sha256": "45ed13904e0891b21aacfa85a167efe07fac9c6c4fafd0553f96abfacf62c178"
     }
   ]
 }
