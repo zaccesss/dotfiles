@@ -46,6 +46,12 @@ games() {
     python3 "$DOTFILES/scripts/games.py" "$@"
 }
 
+# transcribe: speech in audio or video files to a .txt and an .srt beside each one, on this machine.
+# transcribe --help lists the options.
+transcribe() {
+    python3 "$DOTFILES/scripts/transcribe.py" "$@"
+}
+
 # dot: pull the latest dotfiles from the remote and apply the mac profile.
 # run this after making changes on another machine to bring them onto this one.
 dot() {
@@ -123,6 +129,7 @@ _cmds_body() {
     echo "  ${CYAN}copyout${RESET}         ${WHITE}run a command, show its output and copy all of it to the clipboard${RESET}"
     echo "  ${CYAN}logrun${RESET}          ${WHITE}run a command and save its output to ~/logs/<date>-<command>.log${RESET}"
     echo "  ${CYAN}games${RESET}           ${WHITE}six terminal games, from 2048 to Meteors (Q or Esc leaves)${RESET}"
+    echo "  ${CYAN}transcribe${RESET}      ${WHITE}speech in audio or video to a .txt and .srt, on this machine${RESET}"
     echo "  ${CYAN}ll / la${RESET}         ${WHITE}ls -lah / ls -la${RESET}"
     echo "  ${CYAN}mkdir${RESET}           ${WHITE}mkdir -pv (creates parent dirs, verbose)${RESET}"
     echo "  ${CYAN}mkcd${RESET}            ${WHITE}mkdir + cd in one step${RESET}"

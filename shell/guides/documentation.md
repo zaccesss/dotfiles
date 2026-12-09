@@ -210,6 +210,7 @@ These are defined in `06-functions` on all platforms.
 | `copyout <command>` | Run a command, show its output as normal and copy all of it (output and errors) to the clipboard, then say how many lines were copied: `pbcopy` on macOS, `clip.exe` under WSL, `wl-copy` or `xclip` on other Linux and `Set-Clipboard` on Windows. The command's exit status is kept |
 | `logrun <command>` | Run a command with its output shown live and saved to `~/logs/<YYYY-MM-DD_HHMMSS>-<command>.log` (`~\logs` on Windows), then print the log's path. The command's exit status is kept |
 | `games` | A menu of six terminal games: 2048, Snake, Blocks, Meteors, Word and a typing test. Arrows choose, Enter plays, Q or Esc leaves any game |
+| `transcribe <file>` | Writes what is said in an audio or video file to a text file and a subtitle file beside it, on this machine. `transcribe --help` lists the options |
 | `mkf <file>` | Create a file (and any missing parent directories) and open it in VS Code. |
 | `mkr <name>` | Scaffold a new Rust project: `cargo new <name>` then open in VS Code. |
 | `mkt <name>` | Scaffold a new TypeScript/Node project with `package.json` and `tsconfig.json`. |

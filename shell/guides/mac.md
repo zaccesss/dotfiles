@@ -166,6 +166,7 @@ Defined in [mac/topics/06-functions.zsh](../mac/topics/06-functions.zsh).
 | `copyout <command>` | Run a command, show its output as normal and copy all of it (output and errors) to the clipboard through `pbcopy`, then say how many lines were copied. The command's exit status is kept |
 | `logrun <command>` | Run a command with its output shown live and saved to `~/logs/<YYYY-MM-DD_HHMMSS>-<command>.log`, then print the log's path. The command's exit status is kept |
 | `games` | A menu of six terminal games: 2048, Snake, Blocks, Meteors, Word and a typing test. Arrows choose, Enter plays, Q or Esc leaves any game |
+| `transcribe <file>` | Writes what is said in an audio or video file to a text file and a subtitle file beside it, on this machine. `transcribe --help` lists the options |
 | `mkf <file>` | Create a file and any missing parent directories |
 | `mkr <name>` | Scaffold a new Rust project with `cargo new` |
 | `mkt <name>` | Scaffold a new TypeScript/Node project |
