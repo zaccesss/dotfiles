@@ -58,6 +58,12 @@ function games {
     python "$env:DOTFILES\scripts\games.py" @args
 }
 
+# transcribe: speech in audio or video files to a .txt and an .srt beside each one, on this machine.
+# transcribe --help lists the options.
+function transcribe {
+    python "$env:DOTFILES\scripts\transcribe.py" @args
+}
+
 # dot: pull the latest dotfiles and apply the Windows profile. a $PROFILE that is a one-line
 # pointer dot-sourcing the repo's loader already follows the pull, so it is left as it is rather
 # than overwritten with a full copy
@@ -122,6 +128,7 @@ function _cmdsBody {
     "  `e[36mcopyout`e[0m`e[37m         run a command, show its output and copy all of it to the clipboard`e[0m"
     "  `e[36mlogrun`e[0m`e[37m          run a command and save its output to ~\logs\<date>-<command>.log`e[0m"
     "  `e[36mgames`e[0m`e[37m           six terminal games, from 2048 to Meteors (Q or Esc leaves)`e[0m"
+    "  `e[36mtranscribe`e[0m`e[37m      speech in audio or video to a .txt and .srt, on this machine`e[0m"
     "  `e[36mll / la`e[0m`e[37m         Get-ChildItem -Force (table / list)`e[0m"
     "  `e[36mmkcd`e[0m`e[37m            mkdir + cd in one step`e[0m"
     "  `e[36mrefresh`e[0m`e[37m         hard-clear terminal and reprint welcome banner`e[0m"

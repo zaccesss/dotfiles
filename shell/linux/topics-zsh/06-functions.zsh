@@ -46,6 +46,12 @@ games() {
     python3 "$DOTFILES/scripts/games.py" "$@"
 }
 
+# transcribe: speech in audio or video files to a .txt and an .srt beside each one, on this machine.
+# transcribe --help lists the options.
+transcribe() {
+    python3 "$DOTFILES/scripts/transcribe.py" "$@"
+}
+
 # dot: pull the latest dotfiles and apply the Linux zsh profile.
 dot() {
     # fall back to the standard clone path when DOTFILES is not set in this shell
@@ -125,6 +131,7 @@ _cmds_body() {
     echo -e "  ${CYAN}copyout${RESET}         ${WHITE}run a command, show its output and copy all of it to the clipboard${RESET}"
     echo -e "  ${CYAN}logrun${RESET}          ${WHITE}run a command and save its output to ~/logs/<date>-<command>.log${RESET}"
     echo -e "  ${CYAN}games${RESET}           ${WHITE}six terminal games, from 2048 to Meteors (Q or Esc leaves)${RESET}"
+    echo -e "  ${CYAN}transcribe${RESET}      ${WHITE}speech in audio or video to a .txt and .srt, on this machine${RESET}"
     echo -e "  ${CYAN}ll / la${RESET}         ${WHITE}ls -lah / ls -la${RESET}"
     echo -e "  ${CYAN}mkdir${RESET}           ${WHITE}mkdir -pv (creates parent dirs, verbose)${RESET}"
     echo -e "  ${CYAN}mkcd${RESET}            ${WHITE}mkdir + cd in one step${RESET}"

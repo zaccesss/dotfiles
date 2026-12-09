@@ -203,6 +203,7 @@ Defined in [linux/topics/06-functions.sh](../linux/topics/06-functions.sh). Iden
 | `copyout <command>` | Run a command, show its output as normal and copy all of it (output and errors) to the clipboard, then say how many lines were copied. Uses `clip.exe` under WSL, otherwise `wl-copy` (Wayland) or `xclip` (X11), with an install hint when none is available. The command's exit status is kept |
 | `logrun <command>` | Run a command with its output shown live and saved to `~/logs/<YYYY-MM-DD_HHMMSS>-<command>.log`, then print the log's path. The command's exit status is kept |
 | `games` | A menu of six terminal games: 2048, Snake, Blocks, Meteors, Word and a typing test. Arrows choose, Enter plays, Q or Esc leaves any game |
+| `transcribe <file>` | Writes what is said in an audio or video file to a text file and a subtitle file beside it, on this machine. `transcribe --help` lists the options |
 | `mkf <file>` | Create a file and any missing parent directories |
 | `mkr <name>` | Scaffold a new Rust project |
 | `mkt <name>` | Scaffold a new TypeScript/Node project |

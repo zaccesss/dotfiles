@@ -7,6 +7,7 @@ Standalone helper scripts that can be run from any platform.
 | `zt.py` | The `zt` theme switcher on macOS and Linux, run by the `zt` and `zacess-theme` functions in the `zacess-theme` topic file. See [Theme switching](#theme-switching) |
 | `build-cmd-macros.py` | Writes `windows/cmd/macros.doskey` and the not ported list in `windows/cmd/README.md` from the PowerShell topic files. `--check` reports when they are out of date |
 | `games.py` | Terminal games: 2048, Snake, Blocks, Meteors, Word and a typing test |
+| `transcribe.py` | The `transcribe` command on every platform: speech in audio and video files to text, on this machine. See [Transcribing](#transcribing) |
 
 ## Theme switching
 
@@ -75,3 +76,14 @@ The Eclipse family and the apps with an apply script (KiCad, Processing, Nextpad
 `termtheme` is the terminals-only front end: `termtheme <theme>` runs `zt pin terminals <theme>`, `termtheme auto` and `termtheme default` pin the terminals to the system or to their own themes, `termtheme follow` runs `zt unpin terminals` and `termtheme` on its own runs `zt current terminals`. `termtheme dark` and `termtheme light` keep their earlier meaning, the Zacess Deep Contrast pair; `zacess-dark` and `zacess-light` reach the themes `zt` calls `dark` and `light`.
 
 A tool that is not installed is skipped and the output says so. Warp is set by hand under Settings > Appearance > Themes. The Ghostty and tmux theme files come from `terminal/terminal/<os>/ghostty` and `terminal/tmux/themes`, both generated from the terminal palette. The theme files themselves come from the Zacess extension, plugin and theme files that [vscode](../../editors/vscode), [jetbrains](../../editors/jetbrains), [zed](../../editors/zed) and [terminal](../../terminal/terminal) install. Eclipse's are read from the [eclipse](../../editors/eclipse) folder's `theme` folder in the same clone unless `ZT_ECLIPSE_THEMES` names another folder. `ZT_ECLIPSE_WORKSPACE` picks another workspace. STM32CubeIDE's themes come from [stm32cubeide](../../editors/stm32cubeide) the same way, with `ZT_STM32_THEMES` and `ZT_STM32_WORKSPACE` in their place.
+
+## Transcribing
+
+`transcribe` writes what is said in an audio or video file to a text file and a subtitle file beside it. It runs on the machine with ffmpeg and [whisper.cpp](https://github.com/ggml-org/whisper.cpp) and nothing is uploaded. Both need to be installed first.
+
+| Command | What it does |
+| --- | --- |
+| `transcribe <file> [more files]` | Writes `<name>.txt` and `<name>.srt` beside each file |
+| `transcribe --get-model` | Downloads the model once |
+| `transcribe --help` | Lists the other options |
+| `python3 transcribe.py --check` | Runs the self-tests |

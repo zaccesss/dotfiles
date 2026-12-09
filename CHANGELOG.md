@@ -8,6 +8,10 @@ A patch step for fixes, a minor step for additions and a major step when the lay
 
 ## [Unreleased]
 
+### Added
+
+- `transcribe` on macOS, Linux and Windows: writes what is said in an audio or video file to a text file and a subtitle file beside it. It runs on the machine with ffmpeg and whisper.cpp. The logic is in `shell/scripts/transcribe.py`, with self-tests behind `--check`.
+
 ### Changed
 
 - Every Zacess theme follows Zacess Themes 1.1.0, which moved the syntax colours that looked alike under colour vision deficiency. The pins for VS Code, Arduino IDE, the JetBrains IDEs, Obsidian, Zed and zacess.nvim name 1.1.0 with new digests. The themes built here for KiCad, Processing, Nextpad++, Notepad++, Vivado, Thonny, MATLAB, LTspice, Proteus, Microchip Studio and STM32CubeIDE are rebuilt from it, as are the Eclipse files and every terminal, btop and nano theme. Zacess High Contrast Light and Zacess Deep Contrast Light now hold all 16 terminal colours to 7:1.
